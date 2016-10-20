@@ -1,3 +1,3 @@
 Welcome to the clipboard.js wiki!
 
-enjoy it!
+Enjoy it!
