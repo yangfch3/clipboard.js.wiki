@@ -8,7 +8,7 @@
 <div id="context">
     点击下方复制按钮，即可进行复制！
 </div>
-<input class="clipboard-btn" data-clipboard-target="#context" data-clipboard-action="copy" type="button" value="复制">
+<input class="clipboard-btn" data-clipboard-target="#content" data-clipboard-action="copy" type="button" value="复制">
 ```
 ```html
 <textarea id="textarea">
